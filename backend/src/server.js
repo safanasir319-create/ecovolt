@@ -21,5 +21,3 @@ if (process.env.NODE_ENV !== "production") {
     server.close(() => process.exit(1));
   });
 }
-
-start();
