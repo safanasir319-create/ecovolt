@@ -12,7 +12,7 @@ module.exports = app;
 
 // For local development: Run the server
 if (process.env.NODE_ENV !== "production") {
-  const server = app.listen(PORT, () => {
+  const server = app.listen(PORT, '0.0.0.0' () => {
     console.log(`[server] EcoVolt API listening on port ${PORT} (${process.env.NODE_ENV || "development"})`);
   });
 
